@@ -5,9 +5,12 @@
 
 namespace mediapipeline {
 
+class Pipeline;
+
 class AbstractPlayer : public Player {
 public:
   boost::shared_ptr<Pipeline> getPipeline() const;
+  int setPlaybackRate(float rate, int serverSide, unsigned long long position);
 };
 
 }
